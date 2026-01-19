@@ -1,2 +1,5 @@
 # git_intro3
-Sophavid choum
+Sophavid Choum-Starkey
+choumsts@oregonstate.edu
+blue
+Bigbang
